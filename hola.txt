@@ -1,4 +1,4 @@
-Hola, soy Rafa desde la ramaA
+Hola, soy Rafa desde master
 Estoy aprendiendo Git
 Hoy es mi primer dia
 Esto lo escribo en la rama prueba
