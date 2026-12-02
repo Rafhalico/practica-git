@@ -1,8 +1,4 @@
-<<<<<<< HEAD
-Hola, soy Rafa desde master
-=======
-Hola, soy Rafa desde la rama B
->>>>>>> rama-b
+Hola, soy rafa y he resuelto mi primer conflicto 
 Estoy aprendiendo Git
 Hoy es mi primer dia
 Esto lo escribo en la rama prueba
