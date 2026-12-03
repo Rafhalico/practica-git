@@ -3,3 +3,4 @@ Estoy aprendiendo Git
 Hoy es mi primer dia
 Esto lo escribo en la rama prueba
 Esto lo ha escrito mi compañero
+Esto lo subo desde mi ordenador
